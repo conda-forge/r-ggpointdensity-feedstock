@@ -3,7 +3,7 @@
 
 package:
   name: r-ggpointdensity
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1dc15d07c5ef15db60afa21bf4e86f8b671986959074fbd9f0f12645bbbf9a59
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
